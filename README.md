@@ -4,7 +4,7 @@ I am a Senior Full Stack Developer with strong experience in frontend architectu
 
 Tech Stack
 - Frontend: React, Micro-frontends (MFEs), Vite, TypeScript/JavaScript
-- Backend: C#, .NET (8/10), RESTful Microservices, GraphQL (BFF), Kafka (Outbox Pattern)
+- Backend: C#, .NET, RESTful Microservices, GraphQL (BFF), Kafka (Outbox Pattern)
 - Databases: CockroachDB, SQL Server, MySQL, Couchbase
 - Workflows, Quality & Observability: Argo Workflows, SonarQube, Backstage, Splunk, Grafana, Sentry
 
