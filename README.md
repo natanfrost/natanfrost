@@ -10,5 +10,5 @@ Tech Stack
 
 Current Focus
 - Advancing toward Technical Leadership and cross-team architecture
-- Exploring AI-assisted engineering across coding, testing, and code review workflows
+- Exploring AI-assisted engineering across coding, testing, code review workflows and agentic solutions
 - Driving code health, shift-left quality practices, and mentorship
